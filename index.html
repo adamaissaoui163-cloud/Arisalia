@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arisalia - Luxury Fragrances</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #fdfbf7, #f3efe6);
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px 20px;
+        }
+
+        .logo {
+            width: 240px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px auto;
+            border-radius: 8px;
+        }
+
+        .subtitle {
+            color: #8c6d46;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            margin-top: 0;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 30px 20px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #e0d0b0;
+            border-radius: 12px;
+            width: 300px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #a67c52;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+
+        .btn {
+            background: #25d366;
+            color: #fff;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #1ebe5d;
+        }
+
+        .contact-section {
+            margin: 40px auto;
+            padding: 25px;
+            background: #f7f3ed;
+            border-top: 1px solid #e0d0b0;
+            border-bottom: 1px solid #e0d0b0;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .contact-section h3 {
+            color: #a67c52;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            margin-bottom: 30px;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <!-- تأكد أن هذا السطر هو الموجود في الـ header -->
+        <img src="logo.jpg"
+            onerror="this.style.display='none'; alert('المتصفح لا يجد ملف logo.jpg في نفس مجلد ملف index.html');"
+            alt="Logo" class="logo">
+        <h1>Arisalia - للعطور الفاخرة</h1>
+        <p class="subtitle">تجربة عطرية فاخرة</p>
+    </header>
+
+    <div class="container">
+        <!-- العطر الأول -->
+        <div class="card">
+            <h3>عطر رويال أود</h3>
+            <p>الحجم: 100ml</p>
+            <div class="price">450 درهم</div>
+            <a href="https://wa.me/212684354525?text=السلام%20عليكم،%20أريد%20طلب%20عطر%20(رويال%20أود)%20بسعر%20450%20درهم."
+                target="_blank" class="btn">اطلب عبر واتساب</a>
+        </div>
+
+        <!-- العطر الثاني -->
+        <div class="card">
+            <h3>عطر بيل فام</h3>
+            <p>الحجم: 90ml</p>
+            <div class="price">380 درهم</div>
+            <a href="https://wa.me/212684354525?text=السلام%20عليكم،%20أريد%20طلب%20عطر%20(بيل%20فام)%20بسعر%20380%20درهم."
+                target="_blank" class="btn">اطلب عبر واتساب</a>
+        </div>
+
+        <!-- العطر الثالث -->
+        <div class="card">
+            <h3>عطر نايل إنسينس</h3>
+            <p>الحجم: 100ml</p>
+            <div class="price">520 درهم</div>
+            <a href="https://wa.me/212684354525?text=السلام%20عليكم،%20أريد%20طلب%20عطر%20(نايل%20إنسينس)%20بسعر%20520%20درهم."
+                target="_blank" class="btn">اطلب عبر واتساب</a>
+        </div>
+    </div>
+
+    <!-- معلومات التواصل والدعم -->
+    <div class="contact-section">
+        <h3>معلومات التواصل والدعم</h3>
+        <p>📞 هاتف المبيعات: <a href="tel:+212684354525"
+                style="color: #a67c52; text-decoration: none; font-weight: bold;">+212 6 84 35 45 25</a></p>
+        <p>📧 البريد الإلكتروني: <a href="mailto:irishousse@gmail.com"
+                style="color: #a67c52; text-decoration: none; font-weight: bold;">irishousse@gmail.com</a></p>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 Irisalia</p>
+    </footer>
+
+</body>
+
+</html>
